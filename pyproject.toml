@@ -1,0 +1,12 @@
+[project]
+name = "tkhwang-agent-lab"
+version = "0.1.0"
+description = "여러 가지 agent를 직접 만들어보며 이해하는 실험실"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["agents/*"]
