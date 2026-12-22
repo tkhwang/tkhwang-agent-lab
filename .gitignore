@@ -290,3 +290,6 @@ tmbootpicker.efi
 # Local env variants (keep the example)
 .env.*
 !.env.example
+
+# Book sample documents (third-party copyright)
+Paestum/
