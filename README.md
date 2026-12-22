@@ -6,9 +6,8 @@
 
 ## 시작하기
 
-[uv](https://docs.astral.sh/uv/)가 필요하다. 인증은 둘 중 하나:
+[uv](https://docs.astral.sh/uv/)가 필요하다. OpenAI API key는 루트의 `.env`에 넣는다:
 
 ```bash
-ant auth login         # 브라우저 로그인. ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart
-cp .env.example .env   # 또는 API key를 .env에 입력
+cp .env.example .env   # OPENAI_API_KEY 값을 입력
 ```
