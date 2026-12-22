@@ -1,13 +1,20 @@
 # tkhwang-agent-lab
 
-여러 가지 agent를 직접 만들어보며 이해하는 실험실.
+A hands-on lab for understanding AI agents by building them. Less reading about agents, more getting my hands dirty.
 
-> 🚧 준비 중. 책을 따라 하며 만든 실습 내용이 앞으로 추가될 예정이다.
+> 🚧 Work in progress. Exercises I build while following along with a book will be added here.
 
-## 시작하기
+## Getting started
 
-[uv](https://docs.astral.sh/uv/)가 필요하다. OpenAI API key는 루트의 `.env`에 넣는다:
+You need [uv](https://docs.astral.sh/uv/). Put your OpenAI API key in `.env` at the repo root:
 
 ```bash
-cp .env.example .env   # OPENAI_API_KEY 값을 입력
+cp .env.example .env   # then set OPENAI_API_KEY
 ```
+
+
+## Contents
+
+* [[Manning] AI Agents and Applications](./manning-ai-agents-and-applications/README.md)
+  * [Summarize the text](./manning-ai-agents-and-applications/ch03/)
+
