@@ -12,10 +12,12 @@ You need [uv](https://docs.astral.sh/uv/). Put your OpenAI API key in `.env` at 
 cp .env.example .env   # then set OPENAI_API_KEY
 ```
 
-
 ## Contents
 
-* [[Manning] AI Agents and Applications](./manning-ai-agents-and-applications/README.md)
-  * [Summarize the text](./manning-ai-agents-and-applications/ch03/)
-* [[Manning] Build an AI Agent from Scratch](./manning-build-an-ai-agent-from-scratch/README.md)
+### [[Manning] Build an AI Agent from Scratch](./manning-build-an-ai-agent-from-scratch/README.md)
 
+![img](./manning-build-an-ai-agent-from-scratch/docs/fig/fig1.7.png)
+
+### [[Manning] AI Agents and Applications](./manning-ai-agents-and-applications/README.md)
+
+* [Summarize the text](./manning-ai-agents-and-applications/ch03/)
