@@ -17,4 +17,5 @@ cp .env.example .env   # then set OPENAI_API_KEY
 
 * [[Manning] AI Agents and Applications](./manning-ai-agents-and-applications/README.md)
   * [Summarize the text](./manning-ai-agents-and-applications/ch03/)
+* [[Manning] Build an AI Agent from Scratch](./manning-build-an-ai-agent-from-scratch/README.md)
 
